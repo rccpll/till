@@ -15,8 +15,8 @@
     "prepare": "git config core.hooksPath .githooks || true"
   },
   "dependencies": {
-    "hono": "^4.13.23",
-    "jose": "^6.2.19"
+    "hono": "^5.0.3",
+    "jose": "^6.3.1"
   },
   "devDependencies": {
     "@cloudflare/vitest-plugin": "^1.13.0",
