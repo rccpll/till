@@ -15,7 +15,7 @@
     "prepare": "git config core.hooksPath .githooks || true"
   },
   "dependencies": {
-    "hono": "^4.13.23",
+    "hono": "^4.13.26",
     "jose": "^6.2.19"
   },
   "devDependencies": {
